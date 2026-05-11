@@ -2,7 +2,7 @@
 
 ## Live demo
 
-https://upwork-demo-6-we-re-looking-for-an-experienced-full-2rq93hqwh.vercel.app
+https://upwork-demo-6-we-re-looking-for-an.vercel.app
 
 
 ModGuard is a deployable Next.js prototype of an AI-assisted moderation
