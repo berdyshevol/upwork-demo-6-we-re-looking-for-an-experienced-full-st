@@ -1,5 +1,10 @@
 # ModGuard — Community Moderation Demo
 
+## Live demo
+
+https://upwork-demo-6-we-re-looking-for-an-experienced-full-2rq93hqwh.vercel.app
+
+
 ModGuard is a deployable Next.js prototype of an AI-assisted moderation
 pipeline: it ingests user-generated content, auto-flags it with a confidence
 score and category tags, routes suspicious items to an admin queue, and lets a
